@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Leonard Forrosuelo, computer engineering student and backend-leaning full-stack developer">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#d0d7de"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="m"><rect x="560" y="0" width="640" height="300" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1200" height="300" rx="14" fill="#f6f8fa"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="13.5" fill="none" stroke="#d0d7de"/>
+  <rect x="560" width="640" height="300" fill="url(#dots)" mask="url(#m)"/>
+
+  <g fill="none" stroke="#3b5bdb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85">
+    <path d="M700 84 H830 L860 114 H1010 L1040 84 H1136"/>
+    <path d="M700 150 H900 L930 180 H1136" opacity="0.7"/>
+    <path d="M700 216 H950 L980 246 H1136" opacity="0.5"/>
+  </g>
+  <g fill="#f6f8fa" stroke="#3b5bdb" stroke-width="2">
+    <circle cx="700" cy="84" r="5"/><circle cx="1136" cy="84" r="5"/>
+    <circle cx="700" cy="150" r="5"/><circle cx="1136" cy="180" r="5"/>
+    <circle cx="700" cy="216" r="5"/><circle cx="1136" cy="246" r="5"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#59636e" text-anchor="end">
+    <text x="1124" y="70">api</text>
+    <text x="1124" y="166">db</text>
+    <text x="1124" y="232">sensor</text>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#59636e">
+    <text x="64" y="84">~/hachimanka</text>
+  </g>
+  <text x="64" y="156" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.5" fill="#1f2328">Leonard Forrosuelo</text>
+  <text x="66" y="198" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#59636e">Backend-leaning full-stack developer. IoT on the side.</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#3b5bdb">
+    <text x="66" y="246">BS Computer Engineering, CIT-U</text>
+  </g>
+</svg>
