@@ -11,7 +11,7 @@ Member of the Google Developer's Club (2025 to present) and the Committee on Int
 
 ```
 building    Lemivon, TecnnecT
-interning   NTV360 (IoT)
+interning   NTV360, Raspberry Pi signage players
 freelance   Aznar Shipping, internal requisition tool
 learning    React, TypeScript, Firebase, Supabase, MongoDB
 ```
@@ -22,7 +22,7 @@ learning    React, TypeScript, Firebase, Supabase, MongoDB
 
 | Role | Where | What I do |
 | ---- | ----- | --------- |
-| **IoT Intern** | NTV360 | Working on IoT systems as part of my CIT-U internship. |
+| **IoT Intern** | NTV360 | Working on the player side of NTV360's indoor digital signage: the Raspberry Pi devices that run the content on screen. |
 | **Freelance Developer** | Aznar Shipping Corporation | Contracted to build their internal requisition tool: a digital version of the paper supply-requisition slip with role-based submission, approval, purchasing and inventory-release workflows, an audit log and email notifications. React, TypeScript, Supabase. Private, company-internal. |
 
 <br>
