@@ -9,47 +9,76 @@ I'm a Computer Engineering student at CIT-U who mostly works on the backend side
 
 Member of the Google Developer's Club (2025 to present) and the Committee on Internal Affairs, Institute of Computer Engineers.
 
-```
-building    Lemivon, TecnnecT
-interning   NTV360, Raspberry Pi signage players
-freelance   Aznar Shipping, internal requisition tool
-learning    React, TypeScript, Firebase, Supabase, MongoDB
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-now-dark.svg">
+  <img src="assets/h-now-light.svg" alt="Now" >
+</picture>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
+  <img src="assets/now-light.svg" alt="Now" width="100%">
+</picture>
 
-## Experience
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-experience-dark.svg">
+  <img src="assets/h-experience-light.svg" alt="Experience" >
+</picture>
 
-| Role | Where | What I do |
-| ---- | ----- | --------- |
-| **IoT Intern** | NTV360 | Working on the player side of NTV360's indoor digital signage: the Raspberry Pi devices that run the content on screen. |
-| **Freelance Developer** | Aznar Shipping Corporation | Contracted to build their internal requisition tool: a digital version of the paper supply-requisition slip with role-based submission, approval, purchasing and inventory-release workflows, an audit log and email notifications. React, TypeScript, Supabase. Private, company-internal. |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/exp-0-dark.svg">
+  <img src="assets/exp-0-light.svg" alt="IoT Intern, NTV360" width="100%">
+</picture>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/exp-1-dark.svg">
+  <img src="assets/exp-1-light.svg" alt="Freelance Developer, Aznar Shipping Corp." width="100%">
+</picture>
 
-## Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg">
+  <img src="assets/h-stack-light.svg" alt="Stack" >
+</picture>
 
-|           |                                                          |
-| --------- | -------------------------------------------------------- |
-| Languages | `Java` `C` `C++` `C#` `Python` `TypeScript` `JavaScript` |
-| Frontend  | `React` `HTML` `CSS` `Figma`                             |
-| Data      | `Firebase` `Supabase` `MongoDB` `MySQL`                  |
-| Tooling   | `Arduino` `Git` `GitHub Actions` `Vercel`                |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Stack" width="100%">
+</picture>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg">
+  <img src="assets/h-work-light.svg" alt="Selected work" >
+</picture>
 
-## Selected work
+<a href="https://study-taa.vercel.app">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-0-dark.svg">
+  <img src="assets/proj-0-light.svg" alt="Lemivon" width="49%">
+</picture>
+</a>
+<a href="https://teknnect-1c19d.web.app">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-1-dark.svg">
+  <img src="assets/proj-1-light.svg" alt="TecnnecT" width="49%">
+</picture>
+</a>
 
-| Project | What it is | Links |
-| ------- | ---------- | ----- |
-| **Lemivon** | AI-powered study platform. I did backend, API integration and database design, and contributed to the frontend. | [Live](https://study-taa.vercel.app) · [Details](https://myblog-psi-pied.vercel.app/projects/lemivon) |
-| **TecnnecT** | Campus app for rentals, lost and found, and messaging. I led it: system design, backend, database, auth, real-time messaging. | [Live](https://teknnect-1c19d.web.app) · [Details](https://myblog-psi-pied.vercel.app/projects/tecnnect) |
-| **TLC Engine** | Multi-tenant platform for academic workload management, with role-based access and per-organization environments. | [Live](https://tlc-engine.vercel.app) · [Source](https://github.com/Hachimanka/tlc_engine) |
-| **StudyTa** | Web study platform for organizing notes and reviewing lessons. | [Source](https://github.com/Hachimanka/StudyTaa) |
+<a href="https://tlc-engine.vercel.app">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-2-dark.svg">
+  <img src="assets/proj-2-light.svg" alt="TLC Engine" width="49%">
+</picture>
+</a>
+<a href="https://github.com/Hachimanka/StudyTaa">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proj-3-dark.svg">
+  <img src="assets/proj-3-light.svg" alt="StudyTa" width="49%">
+</picture>
+</a>
 
-<br>
-
-## Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg">
+  <img src="assets/h-activity-light.svg" alt="Activity" >
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hachimanka/Hachimanka/output/github-contribution-grid-snake-dark.svg">
@@ -57,12 +86,11 @@ learning    React, TypeScript, Firebase, Supabase, MongoDB
 </picture>
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Hachimanka&hide_border=true&bg_color=0d1117&title_color=6b8afd&icon_color=6b8afd&text_color=c9d1d9&hide_title=true&show_icons=true">
-    <img src="https://github-stats-extended.vercel.app/api?username=Hachimanka&hide_border=true&bg_color=ffffff&title_color=3b5bdb&icon_color=3b5bdb&text_color=3d444d&hide_title=true&show_icons=true" width="49%" alt="GitHub stats">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Hachimanka&layout=compact&hide_border=true&bg_color=0d1117&title_color=6b8afd&text_color=c9d1d9">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Hachimanka&layout=compact&hide_border=true&bg_color=ffffff&title_color=3b5bdb&text_color=3d444d" width="49%" alt="Top languages">
-  </picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Hachimanka&hide_border=true&bg_color=0d1117&title_color=6b8afd&icon_color=6b8afd&text_color=c9d1d9&hide_title=true&show_icons=true"><img src="https://github-stats-extended.vercel.app/api?username=Hachimanka&hide_border=true&bg_color=f6f8fa&title_color=3b5bdb&icon_color=3b5bdb&text_color=3d444d&hide_title=true&show_icons=true" width="49%" alt="GitHub stats"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Hachimanka&layout=compact&hide_border=true&bg_color=0d1117&title_color=6b8afd&icon_color=6b8afd&text_color=c9d1d9"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=Hachimanka&layout=compact&hide_border=true&bg_color=f6f8fa&title_color=3b5bdb&icon_color=3b5bdb&text_color=3d444d" width="49%" alt="Top languages"></picture>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" alt="Passion powers my work, curiosity shapes my innovation." width="100%">
+</picture>

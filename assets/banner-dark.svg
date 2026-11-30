@@ -23,18 +23,18 @@
     <circle cx="700" cy="150" r="5"/><circle cx="1136" cy="180" r="5"/>
     <circle cx="700" cy="216" r="5"/><circle cx="1136" cy="246" r="5"/>
   </g>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e" text-anchor="end">
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#8b949e" text-anchor="end">
     <text x="1124" y="70">api</text>
     <text x="1124" y="166">db</text>
     <text x="1124" y="232">sensor</text>
   </g>
 
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#8b949e">
     <text x="64" y="84">~/hachimanka</text>
   </g>
   <text x="64" y="156" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.5" fill="#e6edf3">Leonard Forrosuelo</text>
   <text x="66" y="198" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#8b949e">Backend-leaning full-stack developer. IoT on the side.</text>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#6b8afd">
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#6b8afd">
     <text x="66" y="246">BS Computer Engineering, CIT-U</text>
   </g>
 </svg>
