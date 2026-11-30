@@ -5,15 +5,25 @@
 
 [Portfolio](https://myblog-psi-pied.vercel.app/) &nbsp;/&nbsp; [LinkedIn](https://linkedin.com/in/leonard-forrosuelo-6411933a3) &nbsp;/&nbsp; [Facebook](https://web.facebook.com/forrosueloleonard.lape)
 
-I'm a Computer Engineering student at CIT-U who mostly works on the backend side of things: APIs, databases, authentication and real-time messaging. I'm currently an IoT intern, and I lead development on [Lemivon](https://myblog-psi-pied.vercel.app/projects/lemivon), an AI-powered study platform, and [TecnnecT](https://myblog-psi-pied.vercel.app/projects/tecnnect), a campus rentals and lost-and-found app.
+I'm a Computer Engineering student at CIT-U who mostly works on the backend side of things: APIs, databases, authentication and real-time messaging. I'm currently an IoT intern at NTV360 and do freelance work for Aznar Shipping Corporation. I also lead development on [Lemivon](https://myblog-psi-pied.vercel.app/projects/lemivon), an AI-powered study platform, and [TecnnecT](https://myblog-psi-pied.vercel.app/projects/tecnnect), a campus rentals and lost-and-found app.
 
 Member of the Google Developer's Club (2025 to present) and the Committee on Internal Affairs, Institute of Computer Engineers.
 
 ```
 building    Lemivon, TecnnecT
-interning   IoT
+interning   NTV360 (IoT)
+freelance   Aznar Shipping, internal requisition tool
 learning    React, TypeScript, Firebase, Supabase, MongoDB
 ```
+
+<br>
+
+## Experience
+
+| Role | Where | What I do |
+| ---- | ----- | --------- |
+| **IoT Intern** | NTV360 | Working on IoT systems as part of my CIT-U internship. |
+| **Freelance Developer** | Aznar Shipping Corporation | Contracted to build their internal requisition tool: a digital version of the paper supply-requisition slip with role-based submission, approval, purchasing and inventory-release workflows, an audit log and email notifications. React, TypeScript, Supabase. Private, company-internal. |
 
 <br>
 
